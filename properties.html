@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Properties</title>
+        <style>
+            .display-box{
+                display:block;
+                width: 150px;
+                height: 200px;
+                padding: 10px;
+                margin: 5px;
+                border: 2px solid red;
+            }
+            .display-box-inline{
+                display:inline-block;
+                width: 200px;
+                height: 140px;
+                padding: 20px;
+                margin: 5px;
+                background-color: aquamarine;
+                text-align: center;
+            }
+            .display-img{
+                display:inline-block;
+                width: 50%;
+                height: 200px;
+                padding: 15px;
+                border-color: brown;
+                border: 2px solid brown;
+                margin: 20px;
+            }
+            .img-display{
+                float: right;
+                width: 200px;
+                height: 150px;
+                opacity: 0.5;
+            }
+
+            *{
+                padding: 0px;
+                margin: 0px;
+            }
+            h3{
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <section>
+            <h3>CSS Display examples</h3>
+            <p class="display-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex quaerat quam deleniti, possimus nostrum impedit recusandae ea nobis fugiat earum consequatur commodi exercitationem natus magnam voluptatum ratione ducimus </p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo quos corporis in enim totam officia, animi laboriosam esse eligendi unde aspernatur doloribus autem tempora nam eum at maiores possimus qui.
+            <div class="display-box-inline">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex quaerat quam deleniti, possimus nostrum impedit recusandae ea nobis fugiat earum consequatur commodi exercitationem natus magnam voluptatum ratione ducimus </div>
+            <div class="display-box-inline">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex quaerat quam deleniti, possimus nostrum impedit recusandae ea nobis fugiat earum consequatur commodi exercitationem natus magnam voluptatum ratione ducimus </div>
+            <div class="display-box-inline">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex quaerat quam deleniti, possimus nostrum impedit recusandae ea nobis fugiat earum consequatur commodi exercitationem natus magnam voluptatum ratione ducimus </div>
+         </section>
+         <section>
+            <h3>float property</h3>
+            <div class="display-img">
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id deserunt impedit in, excepturi cum atque maxime accusamus repellat fugiat debitis ut minus aperiam sed esse facilis nulla, quod quae ea?</p>
+                    <img src="mobile.jpg" alt="mobile" class="img-display">
+            </div>
+         </section>
+         <section>
+            <h3>visibility property</h3>
+            <div style="border: 2px solid red; width: 400px; height: 200px; margin: 20px;">
+                <img src="mobile.jpg">mobiles</img>
+                <img src="mobile.jpg">style="visibility: hidden;">mobile1</img>
+                <img src="mobile.jpg">mobile2</img>
+            </div>
+         </section>
+    </body>
+</html>
